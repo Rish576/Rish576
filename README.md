@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi 👋 I'm Rishitha Krishna Gurrala
 
-<!--
-**Rish576/Rish576** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Aspiring Data Analyst | Machine Learning & IoT Enthusiast  
 
-Here are some ideas to get you started:
+### 🔧 Skills
+- Python
+- Data Analysis
+- Machine Learning
+- HTML, CSS
+- Basic JavaScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 Projects
+- Anomaly Detection
+- News Sentiment Analyzer
+- Random Forest & Decision Tree
+- Linear & Logistic Regression
+
+### 🌱 Currently Learning
+- Exploratory Data Analysis
+- Internet of Things (IoT)
+
+📫 Connect with me on LinkedIn
+
