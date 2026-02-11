@@ -4,7 +4,6 @@
 
 ### 🔧 Skills
 - Python
-- Data Analysis
 - Machine Learning
 - HTML, CSS
 - Basic JavaScript
