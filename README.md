@@ -1,6 +1,6 @@
 ## Hi 👋 I'm Rishitha Krishna Gurrala
 
-🚀 Aspiring Data Analyst | Machine Learning & IoT Enthusiast  
+🚀 Machine Learning & IoT Enthusiast  
 
 ### 🔧 Skills
 - Python
